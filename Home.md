@@ -45,7 +45,9 @@ El JVM Scheduler es como el gerente que reparte tareas entre los empleados (Plat
 🔴 **Parte roja (abajo):** el mundo del sistema operativo (OS).
 
 Aquí están los hilos reales (OS Threads) que sí se ejecutan en el CPU.
-El sistema operativo también tiene su propio gerente (OS Scheduler). Gracias a esto, Java puede manejar muchísimas tareas sin gastar tanto como antes.
+El sistema operativo también tiene su propio gerente (OS Scheduler).
+
+=) Gracias a esto, Java puede manejar muchísimas tareas sin gastar tanto como antes.
 
 ## Comparativa: Virtual Threads vs Platform Threads
 
